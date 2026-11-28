@@ -38,6 +38,7 @@ Write "None" if the pull request covers the whole issue.
 - [ ] Branch name is `story/ODK-<n>`, `task/ODK-<n>` or `bug/ODK-<n>`
 - [ ] Every commit follows `<type>(ODK-<n>): <description>`
 - [ ] Every item of the Definition of Done in the Jira issue is met, or listed under "Not in this pull request"
-- [ ] No video, image of a person or model weights are committed
+- [ ] No videos, images of people, model weights, secrets (passwords, tokens, `.env`) or personal data are committed
 - [ ] Documents: all sources are cited in IEEE style
 - [ ] A teammate is added in the **Reviewers** field, and the Jira issue is in **Review**
+ 
