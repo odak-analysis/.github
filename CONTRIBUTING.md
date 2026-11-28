@@ -193,7 +193,7 @@ All changes reach `main` through a pull request; merging locally is not allowed 
 
 1. Push your branch and open a pull request into `main`.
 2. Title: `ODK-<n>: <short summary>`, for example `ODK-42: Read video and detect people`.
-3. Fill in the pull request template: what changed and why, the Definition of Done from Jira with what is done ticked, and what the reviewer should look at.
+3. Fill in the pull request template: what changed and why, and the Definition of Done from Jira with what is done ticked.
 4. Add one teammate in the **Reviewers** field. The Team Leader watches how reviews are distributed and may change the reviewer.
 5. Move the Jira issue to **Review**.
 

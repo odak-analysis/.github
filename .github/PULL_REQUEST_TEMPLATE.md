@@ -12,10 +12,6 @@ ODK-<n> — https://hasat.atlassian.net/browse/ODK-<n>
 
 - [ ] 
 
-## Notes for the reviewer
-
-<!-- What should the reviewer focus on? Anything unfinished or uncertain? -->
-
 ## Checklist
 
 - [ ] Branch name is `story/ODK-<n>`, `task/ODK-<n>` or `bug/ODK-<n>`
