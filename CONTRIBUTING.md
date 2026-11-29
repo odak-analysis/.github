@@ -72,9 +72,10 @@ Use the issue type that fits the work:
 
 | Issue type | Use for |
 |---|---|
-| Story | A feature that a user of ODAK can see |
-| Task | Technical, research or document work |
-| Bug | Something that worked before and is broken now |
+| Epic | A subsystem that spans several sprints: Frontend, Backend or Infrastructure (DevOps, MLOps) (Handbook > Segmenting Work into Epic, Story/Task/Bug) |
+| Story | A product feature. Every Story has an Epic as parent (Handbook > Story) and the Technical Tree label of its item (Logging Technical Tree Progress on Jira) |
+| Task | Research, document or technical work that is not a product feature (Week 2 lecture) |
+| Bug | A defect found by manual, unit or integration tests. Technical meeting action points never become Bugs, only Stories or Tasks (Handbook > Sprint Planning Meeting) |
 
 ## 4. Branches
 
