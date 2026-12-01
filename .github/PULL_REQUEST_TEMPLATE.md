@@ -40,5 +40,6 @@ Write "None" if the pull request covers the whole issue.
 - [ ] Every item of the Definition of Done in the Jira issue is met, or listed under "Not in this pull request"
 - [ ] No videos, images of people, model weights, secrets (passwords, tokens, `.env`) or personal data are committed
 - [ ] Documents: all sources are cited in IEEE style
+- [ ] You are added in the **Assignees** field
 - [ ] A teammate is added in the **Reviewers** field, and the Jira issue is in **Review**
  

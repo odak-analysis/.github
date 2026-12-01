@@ -56,7 +56,7 @@ Each issue goes through the same cycle (Handbook > GitHub Flow; SE 4910 Week 7):
 | 1 | Pick an issue assigned to you | To Do → **In Progress** |
 | 2 | Create a branch from the latest `main` | In Progress |
 | 3 | Commit your changes in small, named commits | In Progress |
-| 4 | Push and open a pull request, add a reviewer | **Review** |
+| 4 | Push and open a pull request, add yourself as assignee and a reviewer | **Review** |
 | 5 | Discuss in the pull request and push fixes | Review (back to In Progress if changes are requested) |
 | 6 | The Team Leader merges after approval | **Done** |
 | 7 | Update your local `main` and pick the next issue | — |
@@ -195,8 +195,9 @@ All changes reach `main` through a pull request; merging locally is not allowed 
 1. Push your branch and open a pull request into `main`.
 2. Title: `ODK-<n>: <short summary>`, for example `ODK-42: Read video and detect people`.
 3. Fill in the pull request template: what changed and why, and the Definition of Done from Jira with what is done ticked.
-4. Add one teammate in the **Reviewers** field. The Team Leader watches how reviews are distributed and may change the reviewer.
-5. Move the Jira issue to **Review**.
+4. Add yourself, the developer of the issue, in the **Assignees** field (JIRA + GitHub Integration).
+5. Add one teammate in the **Reviewers** field. The Team Leader watches how reviews are distributed and may change the reviewer.
+6. Move the Jira issue to **Review**.
 
 If you want early feedback on unfinished work, open the pull request as a **Draft**. Mark it **Ready for review** and add the reviewer when it is finished; until then, keep the issue in **In Progress**.
 
