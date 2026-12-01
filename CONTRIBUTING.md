@@ -77,6 +77,8 @@ Use the issue type that fits the work:
 | Task | Work that needs to be done but is not a user-facing feature: technical, operational or supporting work such as setup, research or documents (Atlassian) |
 | Bug | A problem that impairs or prevents a function of the product (Atlassian). Bugs are found by manual, unit or integration tests; technical meeting action points become Stories or Tasks, never Bugs (Handbook > Sprint Planning Meeting) |
 
+From Sprint 5, every Story gets the Technical Tree id(s) of the item(s) it implements in the **Labels** field (Logging Technical Tree Progress on Jira). The rules, the full list of ids and the TID → Jira issue table are on the Confluence page [Technical Tree and Jira Labels](https://hasat.atlassian.net/wiki/spaces/O/pages/32243713/Technical+Tree+and+Jira+Labels).
+
 ## 4. Branches
 
 ### Naming
