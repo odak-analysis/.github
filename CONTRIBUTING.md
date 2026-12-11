@@ -56,7 +56,7 @@ Each issue goes through the same cycle (Handbook > GitHub Flow; SE 4910 Week 7):
 | 1 | Pick an issue assigned to you | To Do → **In Progress** |
 | 2 | Create a branch from the latest `main` | In Progress |
 | 3 | Commit your changes in small, named commits | In Progress |
-| 4 | Push and open a pull request, add a reviewer | **Review** |
+| 4 | Push and open a pull request, add yourself as assignee and a reviewer | **Review** |
 | 5 | Discuss in the pull request and push fixes | Review (back to In Progress if changes are requested) |
 | 6 | The Team Leader merges after approval | **Done** |
 | 7 | Update your local `main` and pick the next issue | — |
@@ -72,9 +72,12 @@ Use the issue type that fits the work:
 
 | Issue type | Use for |
 |---|---|
-| Story | A feature that a user of ODAK can see |
-| Task | Technical, research or document work |
-| Bug | Something that worked before and is broken now |
+| Epic | A large body of work that lasts for several sprints and is broken down into Stories, Tasks and Bugs (Handbook > Epic; Atlassian). Usually a subsystem, for example Edge Analysis Module, Central Server, Web Dashboard or Infrastructure (Handbook > Segmenting Work into Epic, Story/Task/Bug), or a course document such as the Proposal (Week 2 lecture) |
+| Story | The smallest unit of planned work: any work that takes one working day or longer, usually adding or improving a feature of ODAK, including research, setup or documents of that size (Advisor, 11.12.2026). Every Story has an Epic as parent (Handbook > Story) and a story point estimate. From Sprint 5, the id(s) of the Technical Tree item(s) it implements go in the Labels field, for example `SCRT-4-1` (Logging Technical Tree Progress on Jira) |
+| Task | A small piece of work that comes up during the sprint and takes less than one working day, for example a configuration change or a backup. A Task gets no story points and no Technical Tree label; it only records who did the work (Advisor, 11.12.2026) |
+| Bug | A problem that impairs or prevents a function of the product (Atlassian). Bugs are found by manual, unit or integration tests; technical meeting action points become Stories or Tasks, never Bugs (Handbook > Technical Meetings) |
+
+From Sprint 5, every Story gets the Technical Tree id(s) of the item(s) it implements in the **Labels** field (Logging Technical Tree Progress on Jira). The rules, the full list of ids and the TID → Jira issue table are on the Confluence page [Technical Tree and Jira Labels](https://hasat.atlassian.net/wiki/spaces/O/pages/32243713/Technical+Tree+and+Jira+Labels).
 
 ## 4. Branches
 
@@ -194,8 +197,9 @@ All changes reach `main` through a pull request; merging locally is not allowed 
 1. Push your branch and open a pull request into `main`.
 2. Title: `ODK-<n>: <short summary>`, for example `ODK-42: Read video and detect people`.
 3. Fill in the pull request template: what changed and why, and the Definition of Done from Jira with what is done ticked.
-4. Add one teammate in the **Reviewers** field. The Team Leader watches how reviews are distributed and may change the reviewer.
-5. Move the Jira issue to **Review**.
+4. Add yourself, the developer of the issue, in the **Assignees** field (JIRA + GitHub Integration).
+5. Add one teammate in the **Reviewers** field. The Team Leader watches how reviews are distributed and may change the reviewer.
+6. Move the Jira issue to **Review**.
 
 If you want early feedback on unfinished work, open the pull request as a **Draft**. Mark it **Ready for review** and add the reviewer when it is finished; until then, keep the issue in **In Progress**.
 
